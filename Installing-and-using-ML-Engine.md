@@ -10,7 +10,7 @@ From PyPI ([pypi](https://pypi.org/))
 
 `>>> MLPOA.run_mlengine()`
 
-For running the ML Engine continuously as a background process:
+For running the ML Engine continuously as a background process (On Linux server):
  
 	### Get the location where the mlengine package is installed
 	pip show mlengine | grep Location 
