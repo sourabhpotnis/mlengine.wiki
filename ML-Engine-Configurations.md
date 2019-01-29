@@ -24,8 +24,8 @@ To enable SSL/HTTPS connection to ML Engine, store the certificate(.cer) and key
 
 `ssl = on`
 
-`mlengine_certificate = ml_engine.cer`
+`mlengine_certificate = <ml_engine_certificate.cer>`
 
-`mlengine_key = ml_engine.key`
+`mlengine_key = <ml_engine_key.key>`
 
 
