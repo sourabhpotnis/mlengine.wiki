@@ -10,9 +10,9 @@ From PyPI ([pypi](https://pypi.org/))
     pip install mlengine
 
 ## Starting the ML Engine
-`>>> import MLPOA`
+`>>> import mlengine`
 
-`>>> MLPOA.run_mlengine()`
+`>>> mlengine.run_mlengine()`
 
 For running the ML Engine continuously as a background process (On Linux server):
  
