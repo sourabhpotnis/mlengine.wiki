@@ -1,5 +1,9 @@
 ## Installing the ML Engine
 The source code is currently hosted on GitHub at: [ML Engine](https://github.com/sourabhpotnis/mlengine/)
+First install all the dependencies:
+
+    pip install -r requirements.txt 
+
 
 From PyPI ([pypi](https://pypi.org/))
 
